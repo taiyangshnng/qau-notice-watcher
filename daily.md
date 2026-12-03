@@ -1,27 +1,35 @@
 # 青岛农业大学每日通知摘要
 
-生成时间：2026-12-03 02:44:23 北京时间
-今日新增通知总数：4
-活动类通知数量：1
+生成时间：2026-12-04 06:27:49 北京时间
+今日新增通知总数：6
+活动类通知数量：3
 
 ## 学生活动
 
-- 【学生工作处】[关于举办青岛农业大学第八届辅导员素质能力大赛基础知识测试的通知](https://xgb.qau.edu.cn/content/zxtz/a66e509686f44468934f7c712923e308)
-  - 日期：2026-12-02
-  - 标签：competition, admin
+- 【校团委】[关于开展2026-2027学年学生社团指导教师选聘工作的通知](https://youth.qau.edu.cn/content/tongzhigonggao/ca7e3eb92ae1470aa50ae8936b44b386)
+  - 日期：2026-12-03
+  - 标签：activity, admin
+  - 对象：student
+- 【校团委】[关于公布“2026 年暑期社会实践优秀团队评选”结果的通知](https://youth.qau.edu.cn/content/tongzhigonggao/ffee53eb9fa343d98cf3f114ccb5fdc2)
+  - 日期：2026-12-03
+  - 标签：competition, volunteer, activity, admin
+  - 对象：student
+- 【校团委】[青岛农业大学“青春，我最虹”第二十六届“展特长，推新人”系列比赛获奖名单](https://youth.qau.edu.cn/content/tongzhigonggao/b2a4693a4d6841de876acf241c6fbc7a)
+  - 日期：2026-12-03
+  - 标签：competition
+  - 对象：student
+- 【校团委】[关于公布共青团青岛农业大学委员会2026—2027学年兼职团干部（学生）人员名单的通知](https://youth.qau.edu.cn/content/tongzhigonggao/f474076e6c53408b9521b99c74032d9f)
+  - 日期：2026-11-06
+  - 标签：admin
   - 对象：student
 
-## 本科生教务
+## 学校级公告
 
-- 【教务处】[关于2026年下半年全国大学英语四六级考试（笔试）听力试音的通知](https://jw.qau.edu.cn/content/xstz/dcf0f229bedf416aac187be544ea3d32)
-  - 日期：2026-12-01
-  - 标签：exam, admin
+- 【学生工作处】[【公示】关于对2026年学生思想政治教育“一院一品”特色品牌立项名单的公示](https://xgb.qau.edu.cn/content/zxtz/961e9d25049145fd9a2a12f52d85c465)
+  - 日期：2026-12-03
+  - 标签：admin
   - 对象：student
-- 【教务处】[2026年下半年全国大学英语四六级考试（笔试）考生须知](https://jw.qau.edu.cn/content/xstz/8a33f3a9c5794d099bc480b7bd30c204)
-  - 日期：2026-12-01
-  - 标签：exam
-  - 对象：student
-- 【教务处】[关于城阳校区四六级考试教学楼封闭和清理的通知](https://jw.qau.edu.cn/content/xstz/8a8e454db06445fdae96864e998a3f18)
-  - 日期：2026-12-01
-  - 标签：exam, admin
+- 【学生工作处】[关于开展学生教育管理专项督查的通知](https://xgb.qau.edu.cn/content/zxtz/91c7ae4634c74098b4fe4c73d0788afb)
+  - 日期：2026-12-03
+  - 标签：admin
   - 对象：student
