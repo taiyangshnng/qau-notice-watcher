@@ -1,34 +1,24 @@
 # 青岛农业大学每日通知摘要
 
-生成时间：2026-12-14 19:11:12 北京时间
-今日新增通知总数：5
-活动类通知数量：2
-
-## 学生活动
-
-- 【校团委】[关于开展2026年青岛农业大学学生社团注册工作的通知](https://youth.qau.edu.cn/content/tongzhigonggao/99de4aaf6b49409b88de2fb5604f0b77)
-  - 日期：2026-12-14
-  - 标签：activity, admin
-  - 对象：student
-- 【校团委】[青岛农业大学第九次学生代表大会、第七次研究生代表大会顺利召开](https://youth.qau.edu.cn/content/tuanxuexinxi/631c312c70ad449994a5c98948da2196)
-  - 日期：2026-12-14
-  - 标签：other
-  - 对象：student
-- 【教务处】[关于征集校级本科教学改革研究项目选题建议的通知](https://jw.qau.edu.cn/content/jstz/1543eeaaeda3497487f955877231fa6a)
-  - 日期：2026-12-14
-  - 标签：competition, admin
-  - 对象：teacher
+生成时间：2026-12-16 01:13:16 北京时间
+今日新增通知总数：4
+活动类通知数量：0
 
 ## 本科生教务
 
-- 【教务处】[2025级大学英语IV选课通知](https://jw.qau.edu.cn/contentlink?id=e63be916b5b249e081fec0a9126dee50&modelid=1)
-  - 日期：2026-12-14
+- 【教务处】[关于公布2026-2027学年第一学期期末考试安排的通知（学生）](https://jw.qau.edu.cn/content/xstz/2c1486576bdf4a0d80c85aa5b9784aa0)
+  - 日期：2026-12-15
   - 标签：exam, admin
   - 对象：student
-
-## 其他
-
-- 【学生工作处】[关于表彰第二十届大学生公寓文化节优秀组织单位、获奖个人的决定](https://xgb.qau.edu.cn/content/zxtz/84359795c3304f37a6a2d6d6a6c12c21)
-  - 日期：2026-12-14
-  - 标签：other
+- 【教务处】[2026-2027学年第一学期期末考试工作实施意见（青农大教发〔2026〕28号）](https://jw.qau.edu.cn/content/xstz/ef5cd043c5014780b6ffeff03a894e3d)
+  - 日期：2026-12-15
+  - 标签：exam
   - 对象：student
+- 【教务处】[关于研究生招生考试期间课程调整的通知](https://jw.qau.edu.cn/content/jstz/08ded81eed85480f80a36ae07fb97dc3)
+  - 日期：2026-12-14
+  - 标签：exam, admin
+  - 对象：teacher
+- 【教务处】[2026-2027学年第一学期期末考试工作实施意见（青农大教发〔2026〕28号）](https://jw.qau.edu.cn/content/jstz/9919b0fca181479d938357afd8d807c0)
+  - 日期：2026-12-15
+  - 标签：exam
+  - 对象：teacher
