@@ -1,11 +1,11 @@
 {
-  "started_at": "2026-12-28T03:33:28",
-  "finished_at": "2026-12-28T03:34:31",
+  "started_at": "2026-12-29T05:03:05",
+  "finished_at": "2026-12-29T05:04:07",
   "init_mode": false,
   "preview_mode": false,
   "total_channels": 9,
   "successful_channels": 7,
-  "total_new": 1,
+  "total_new": 4,
   "initialized_count": 0,
   "channels": [
     {
@@ -16,7 +16,7 @@
       "http_status": 200,
       "attempts": 1,
       "parsed_count": 10,
-      "new_count": 0,
+      "new_count": 2,
       "error": null
     },
     {
@@ -104,7 +104,7 @@
       "http_status": 200,
       "attempts": 1,
       "parsed_count": 10,
-      "new_count": 0,
+      "new_count": 1,
       "error": null
     }
   ],
@@ -118,6 +118,6 @@
   },
   "reports": {
     "latest": "daily.md",
-    "archive": "reports/2026-12-28.md"
+    "archive": "reports/2026-12-29.md"
   }
 }
