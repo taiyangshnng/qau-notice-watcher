@@ -1,10 +1,10 @@
 {
-  "started_at": "2026-12-29T05:03:05",
-  "finished_at": "2026-12-29T05:04:07",
+  "started_at": "2026-12-30T03:52:27",
+  "finished_at": "2026-12-30T03:53:30",
   "init_mode": false,
   "preview_mode": false,
   "total_channels": 9,
-  "successful_channels": 7,
+  "successful_channels": 9,
   "total_new": 4,
   "initialized_count": 0,
   "channels": [
@@ -16,30 +16,30 @@
       "http_status": 200,
       "attempts": 1,
       "parsed_count": 10,
-      "new_count": 2,
+      "new_count": 0,
       "error": null
     },
     {
       "id": "youth_notices",
       "name": "校团委-通知公告",
       "url": "https://youth.qau.edu.cn/channel/tongzhigonggao",
-      "status": "http_error",
-      "http_status": 403,
+      "status": "ok",
+      "http_status": 200,
       "attempts": 1,
-      "parsed_count": 0,
-      "new_count": 0,
-      "error": "HTTP 403"
+      "parsed_count": 10,
+      "new_count": 2,
+      "error": null
     },
     {
       "id": "youth_news",
       "name": "校团委-团学信息",
       "url": "https://youth.qau.edu.cn/channel/tuanxuexinxi",
-      "status": "http_error",
-      "http_status": 403,
+      "status": "ok",
+      "http_status": 200,
       "attempts": 1,
-      "parsed_count": 0,
-      "new_count": 0,
-      "error": "HTTP 403"
+      "parsed_count": 10,
+      "new_count": 2,
+      "error": null
     },
     {
       "id": "jw_student",
@@ -60,7 +60,7 @@
       "http_status": 200,
       "attempts": 1,
       "parsed_count": 12,
-      "new_count": 1,
+      "new_count": 0,
       "error": null
     },
     {
@@ -104,7 +104,7 @@
       "http_status": 200,
       "attempts": 1,
       "parsed_count": 10,
-      "new_count": 1,
+      "new_count": 0,
       "error": null
     }
   ],
@@ -118,6 +118,6 @@
   },
   "reports": {
     "latest": "daily.md",
-    "archive": "reports/2026-12-29.md"
+    "archive": "reports/2026-12-30.md"
   }
 }
